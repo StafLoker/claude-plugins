@@ -1,0 +1,17 @@
+{
+  "name": "stafloker",
+  "owner": { "name": "StafLoker" },
+  "description": "Claude Code plugins by StafLoker.",
+  "plugins": [
+    {
+      "name": "old-man",
+      "source": { "source": "github", "repo": "StafLoker/old-man" },
+      "description": "Agent skills for disciplined, no-nonsense software engineering."
+    },
+    {
+      "name": "usage-bar",
+      "source": { "source": "github", "repo": "StafLoker/claude-code-usage-bar" },
+      "description": "Status line: 5h limit usage, time until reset and context size."
+    }
+  ]
+}
